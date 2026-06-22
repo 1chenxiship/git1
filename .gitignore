@@ -1,2 +1,8 @@
+.git-repo
+.git-work
+.git_work
+.git_file
+.git_old_dir
+test-write.txt
+
 .git_backup
-.git
